@@ -84,12 +84,8 @@ const Projects = () => {
                                     Qualterm makes investing simple. Get stock analysis, custom KPIs, valuation metrics, filings, and decades of price history in your terminal.
                                 </p>
                                 <br />
-                                <Carousel>
-                                    <SwiperSlide className="carousel-slide carousel-slide-wide">
-                                        <img src="/images/bbg-terminal-kpi.png" alt="Qualterm KPI cards" />
-                                    </SwiperSlide>
-                                    <br />
-                                </Carousel>
+                                <img src="/images/qualterm-kpi.png" alt="Qualterm KPI screen with Fundamentals and Metrics tabs" style={{ width: '100%', borderRadius: '1em' }} />
+                                <br />
                             </Box>
                         </AnimatedSection>
                         <AnimatedSection index={1}>
