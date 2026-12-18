@@ -51,6 +51,49 @@ const Projects = () => {
                             <Box>
                                 <Heading as="h4" fontSize={'1.5em'} mb={4}>
                                     <Link
+                                        href="https://github.com/anuragkar-dev/anurags-bbg-terminal"
+                                        display="inline-flex"
+                                        alignItems="center"
+                                        style={{ gap: 10 }}
+                                        pl={2}
+                                        color={textColor}
+                                        _hover={{
+                                            textDecoration: 'none',
+                                            bgGradient: gradientColors,
+                                            bgClip: 'text',
+                                            color: 'transparent'
+                                        }}
+                                        transition="all 0.3s ease"
+                                    >
+                                        <PiLinkBold color={textColor} />
+                                        <Box
+                                            as="span"
+                                            _hover={{
+                                                bgGradient: gradientColors,
+                                                bgClip: 'text',
+                                                color: 'transparent'
+                                            }}
+                                        >
+                                            Anurag&apos;s BBG Terminal
+                                        </Box>
+                                        <IoLogoPython color={logoColor} />
+                                        <TbApi color={logoColor} />
+                                    </Link>
+                                </Heading>
+                                <p>
+                                    A Bloomberg-style terminal in your
+                                    terminal. GP charts, KPI cards, financials,
+                                    filings, and macro data from Yahoo Finance,
+                                    SEC EDGAR, and FRED, rendered as real
+                                    matplotlib charts in a Textual TUI.
+                                </p>
+                                <br />
+                            </Box>
+                        </AnimatedSection>
+                        <AnimatedSection index={1}>
+                            <Box>
+                                <Heading as="h4" fontSize={'1.5em'} mb={4}>
+                                    <Link
                                         href="https://github.com/F1-Buddy/f1buddy-python"
                                         display="inline-flex"
                                         alignItems="center"
