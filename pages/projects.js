@@ -51,7 +51,7 @@ const Projects = () => {
                             <Box>
                                 <Heading as="h4" fontSize={'1.5em'} mb={4}>
                                     <Link
-                                        href="https://github.com/anuragkar-dev/anurags-bbg-terminal"
+                                        href="https://github.com/anuragkar-dev/qualterm"
                                         display="inline-flex"
                                         alignItems="center"
                                         style={{ gap: 10 }}
