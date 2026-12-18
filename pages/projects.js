@@ -89,13 +89,13 @@ const Projects = () => {
                                 </p>
                                 <br />
                                 <Carousel>
-                                    <SwiperSlide className="carousel-slide">
+                                    <SwiperSlide className="carousel-slide carousel-slide-wide">
                                         <img src="/images/bbg-terminal-kpi.png" alt="BBG Terminal KPI cards" />
                                     </SwiperSlide>
-                                    <SwiperSlide className="carousel-slide">
+                                    <SwiperSlide className="carousel-slide carousel-slide-wide">
                                         <img src="/images/bbg-terminal-gp.png" alt="BBG Terminal GP chart" />
                                     </SwiperSlide>
-                                    <SwiperSlide className="carousel-slide">
+                                    <SwiperSlide className="carousel-slide carousel-slide-wide">
                                         <img src="/images/bbg-terminal-fc.png" alt="BBG Terminal financial cards" />
                                     </SwiperSlide>
                                     <br />

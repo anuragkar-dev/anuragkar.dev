@@ -33,3 +33,8 @@
         transparent
     );
 }
+
+.carousel-slide-wide > img {
+    object-fit: contain;
+    height: auto;
+}

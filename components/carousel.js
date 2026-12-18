@@ -55,10 +55,7 @@ const Carousel = ({ children }) => {
                     depth: 300,
                     modifier: 2.5
                 }}
-                pagination={{
-                    clickable: true,
-                    el: '.swiper-pagination'
-                }}
+                pagination={{ clickable: true }}
                 modules={[EffectCoverflow, Autoplay, Pagination]}
                 style={{
                     marginRight: margins,
