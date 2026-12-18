@@ -88,6 +88,18 @@ const Projects = () => {
                                     matplotlib charts in a Textual TUI.
                                 </p>
                                 <br />
+                                <Carousel>
+                                    <SwiperSlide className="carousel-slide">
+                                        <img src="/images/bbg-terminal-kpi.png" alt="BBG Terminal KPI cards" />
+                                    </SwiperSlide>
+                                    <SwiperSlide className="carousel-slide">
+                                        <img src="/images/bbg-terminal-gp.png" alt="BBG Terminal GP chart" />
+                                    </SwiperSlide>
+                                    <SwiperSlide className="carousel-slide">
+                                        <img src="/images/bbg-terminal-fc.png" alt="BBG Terminal financial cards" />
+                                    </SwiperSlide>
+                                    <br />
+                                </Carousel>
                             </Box>
                         </AnimatedSection>
                         <AnimatedSection index={1}>
@@ -198,88 +210,6 @@ const Projects = () => {
                                 <VideoPlayer videoSrc="video/wandersync.mp4" videoType="video/mp4" />
                             </Box>
                             <br />
-                        </AnimatedSection>
-                        <AnimatedSection index={2}>
-                        <Box>
-                            <Heading as="h4" fontSize={'1.5em'} mb={4}>
-                                <Link
-                                    href="https://github.com/anuragkar-dev/Sentiment-Analysis"
-                                    display="inline-flex"
-                                    alignItems="center"
-                                    style={{ gap: 10 }}
-                                    pl={2}
-                                    color={textColor}
-                                    _hover={{
-                                        textDecoration: 'none',
-                                        bgGradient: gradientColors,
-                                        bgClip: 'text',
-                                        color: 'transparent'
-                                    }}
-                                    transition="all 0.3s ease"
-                                >
-                                    <PiLinkBold color={textColor} />
-                                    <Box
-                                        as="span"
-                                        _hover={{
-                                            bgGradient: gradientColors,
-                                            bgClip: 'text',
-                                            color: 'transparent'
-                                        }}
-                                    >
-                                        Sentiment Analysis Web App
-                                    </Box>
-                                    <IoLogoPython color={logoColor} />
-                                    <SiFlask color={logoColor} />
-                                    <IoLogoJavascript color={logoColor} />
-                                </Link>
-                            </Heading>
-                            <p>This sentiment analysis Flask app is a multi-modal tool that analyzes sentiment from text, audio, video, and images using machine learning, computer vision, and audio processing techniques.</p>
-                            <br />
-                            <VideoPlayer videoSrc="video/sentiment_project.mp4" videoType="video/mp4" />
-                                <br />
-                            </Box>
-                        </AnimatedSection>
-                        <AnimatedSection index={3}>
-                            <Box>
-                                <Heading as="h4" fontSize={'1.5em'} mb={4}>
-                                    <Link
-                                        href="https://github.com/anuragkar-dev/Movie-React-Project"
-                                        display="inline-flex"
-                                        alignItems="center"
-                                        style={{ gap: 10 }}
-                                        pl={2}
-                                        color={textColor}
-                                        _hover={{
-                                            textDecoration: 'none',
-                                            bgGradient: gradientColors,
-                                            bgClip: 'text',
-                                            color: 'transparent'
-                                        }}
-                                        transition="all 0.3s ease"
-                                    >
-                                        <PiLinkBold color={textColor} />
-                                        <Box
-                                            as="span"
-                                            _hover={{
-                                                bgGradient: gradientColors,
-                                                bgClip: 'text',
-                                                color: 'transparent'
-                                            }}
-                                        >
-                                            Movie Discovery Web App
-                                        </Box>
-                                        <IoLogoReact color={logoColor} />
-                                        <IoLogoNodejs color={logoColor} />
-                                        <IoLogoFirebase color={logoColor} />
-                                        <TbApi color={logoColor} />
-                                    </Link>
-                                </Heading>
-                                <p>
-                                A React-based movie discovery web app that allows users to explore, search, and save their favorite movies.
-                                </p>
-                                <br />
-                                <VideoPlayer videoSrc="video/movie_project.mp4" videoType="video/mp4" />
-                            </Box>
                         </AnimatedSection>
                     </SimpleGrid>
                 </Box>
