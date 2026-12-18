@@ -74,29 +74,19 @@ const Projects = () => {
                                                 color: 'transparent'
                                             }}
                                         >
-                                            Anurag&apos;s BBG Terminal
+                                            Qualterm
                                         </Box>
                                         <IoLogoPython color={logoColor} />
                                         <TbApi color={logoColor} />
                                     </Link>
                                 </Heading>
                                 <p>
-                                    A Bloomberg-style terminal in your
-                                    terminal. GP charts, KPI cards, financials,
-                                    filings, and macro data from Yahoo Finance,
-                                    SEC EDGAR, and FRED, rendered as real
-                                    matplotlib charts in a Textual TUI.
+                                    Qualterm makes investing simple. Get stock analysis, custom KPIs, valuation metrics, filings, and decades of price history in your terminal.
                                 </p>
                                 <br />
                                 <Carousel>
                                     <SwiperSlide className="carousel-slide carousel-slide-wide">
-                                        <img src="/images/bbg-terminal-kpi.png" alt="BBG Terminal KPI cards" />
-                                    </SwiperSlide>
-                                    <SwiperSlide className="carousel-slide carousel-slide-wide">
-                                        <img src="/images/bbg-terminal-gp.png" alt="BBG Terminal GP chart" />
-                                    </SwiperSlide>
-                                    <SwiperSlide className="carousel-slide carousel-slide-wide">
-                                        <img src="/images/bbg-terminal-fc.png" alt="BBG Terminal financial cards" />
+                                        <img src="/images/bbg-terminal-kpi.png" alt="Qualterm KPI cards" />
                                     </SwiperSlide>
                                     <br />
                                 </Carousel>
